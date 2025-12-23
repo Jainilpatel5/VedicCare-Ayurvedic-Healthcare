@@ -1,0 +1,67 @@
+export const doctorsData = [
+  {
+    id: 1,
+    name: "Dr. Ananya Joshi",
+    specialization: "General Ayurveda",
+    experience: 12,
+    fee: 700,
+    rating: 4.8,
+    languages: ["English", "Hindi"],
+    qualifications: "BAMS, MD (Ayurveda)",
+    about:
+      "Dr. Ananya Joshi specializes in holistic Ayurvedic treatments focused on lifestyle disorders and preventive care.",
+    availability: ["10:00 AM", "12:00 PM", "4:00 PM"],
+  },
+  {
+    id: 2,
+    name: "Dr. Rahul Mehta",
+    specialization: "Digestive Health",
+    experience: 9,
+    fee: 600,
+    rating: 4.6,
+    languages: ["English", "Hindi", "Gujarati"],
+    qualifications: "BAMS",
+    about:
+      "Expert in treating digestive disorders using traditional Ayurvedic methods combined with modern diagnosis.",
+    availability: ["11:00 AM", "3:00 PM", "6:00 PM"],
+  },
+  {
+    id: 3,
+    name: "Dr. Kavita Nair",
+    specialization: "Skin & Hair",
+    experience: 8,
+    fee: 800,
+    rating: 4.9,
+    languages: ["English", "Malayalam"],
+    qualifications: "BAMS, PG Diploma in Cosmetology",
+    about:
+      "Dr. Kavita focuses on natural treatments for chronic skin and hair conditions.",
+    availability: ["9:00 AM", "1:00 PM", "5:00 PM"],
+  },
+  {
+    id: 4,
+    name: "Dr. Suresh Iyer",
+    specialization: "Stress & Lifestyle",
+    experience: 15,
+    fee: 900,
+    rating: 4.7,
+    languages: ["English", "Tamil", "Hindi"],
+    qualifications: "BAMS, MD (Manasa Roga)",
+    about:
+      "Specialist in stress management, anxiety, and lifestyle disorders through Ayurveda and counseling.",
+    availability: ["10:30 AM", "2:30 PM", "7:00 PM"],
+  },
+  {
+    id: 5,
+    name: "Dr. Pooja Sharma",
+    specialization: "Joint & Pain",
+    experience: 11,
+    fee: 750,
+    rating: 4.5,
+    languages: ["English", "Hindi"],
+    qualifications: "BAMS",
+    about:
+      "Treats arthritis, joint pain, and musculoskeletal issues with Panchakarma and Ayurvedic therapies.",
+    availability: ["9:30 AM", "12:30 PM", "4:30 PM"],
+  },
+];
